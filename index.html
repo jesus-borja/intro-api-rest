@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Control IoT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-cpu"></i> Sistema IoT
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="control.html">Control</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="monitoreo.html">Monitoreo</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h1 class="display-4">Sistema de Control IoT</h1>
+                <p class="lead">Gestiona y monitorea tus dispositivos IoT de forma remota</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="card-title mb-0">Control de Dispositivos</h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Envía comandos a tus dispositivos IoT y gestiona su estado.</p>
+                        <ul>
+                            <li>Enviar comandos ADELANTE, ATRÁS, DETENER</li>
+                            <li>Control de movimientos específicos</li>
+                            <li>Giros de 90° y 360°</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="control.html" class="btn btn-primary w-100">Ir al Panel de Control</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-header bg-success text-white">
+                        <h5 class="card-title mb-0">Monitoreo en Tiempo Real</h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Visualiza los últimos registros y el estado actual de tus dispositivos.</p>
+                        <ul>
+                            <li>Últimos 10 registros</li>
+                            <li>Actualización automática cada 2 segundos</li>
+                            <li>Estadísticas de uso</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="monitoreo.html" class="btn btn-success w-100">Ir al Panel de Monitoreo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Sistema de Control IoT</h5>
+                    <p>Aplicación web para gestionar y monitorear dispositivos IoT</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h5>Desarrollador</h5>
+                    <p>Jesús Borja<br>
+                        GitHub: <a href="https://github.com/jesus-borja" class="text-white">@jesus-borja</a></p>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-12 text-center">
+                    <p class="mb-0">&copy; 2025 - Todos los derechos reservados</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
