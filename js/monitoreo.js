@@ -18,7 +18,7 @@ async function fetchLastRecords() {
             const records = await response.json();
             
             // Ordenar por fecha (más recientes primero) y tomar los últimos 10
-            const sortedRecords = records.sort((a, b) => new Date(b.date) - new Date(a.date));
+            const sortedRecords = records.sort((a, b) => new Date(b.date) - new Date(a.date)).reverse();
             const lastTenRecords = sortedRecords.slice(0, 10);
             
             allRecords = records; // Guardar todos los registros

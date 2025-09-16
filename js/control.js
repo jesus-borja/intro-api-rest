@@ -78,10 +78,10 @@ async function fetchLastRecords() {
             const records = await response.json();
 
             // Ordenar por fecha (más recientes primero) y tomar los últimos 5
-            const sortedRecords = records.sort(
-                (a, b) => new Date(b.date) - new Date(a.date)
-            );
-            const lastFiveRecords = sortedRecords.slice(0, 5).reverse();
+            const sortedRecords = records
+                .sort((a, b) => new Date(b.date) - new Date(a.date))
+                .reverse();
+            const lastFiveRecords = sortedRecords.slice(0, 5);
 
             displayRecords(lastFiveRecords);
 
